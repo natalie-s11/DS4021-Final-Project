@@ -58,3 +58,4 @@ Include a table listing each group member and their assigned modeling task. Each
 | Kaitlin Luu | Two ensemble methods: one Bagging-type model (e.g., Random Forest) AND one Boosting-type model (e.g., Gradient Boosting) | Student2.ipynb |
 | James Torgerson | One neural network implemented and trained in PyTorch | Student3.ipynb |
 
+
