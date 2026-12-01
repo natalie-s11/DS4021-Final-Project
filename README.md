@@ -23,7 +23,7 @@ List the Python version, Jupyter notebooks, packages (pandas, numpy, scikit-lear
 **Section 2: A map of your documentation.**
 Provide a folder tree listing the files stored in each folder or subfolder.
 
-
+```text
 DS4021 Final Project/
 │
 ├── Data/
@@ -35,9 +35,9 @@ DS4021 Final Project/
 │   │   ├── Final Reporting-Set Evaluation Notebook.ipynb
 │   │   ├── Student1.ipynb
 │   │   ├── Student2.ipynb
-│   │   └── Studen3.ipynb
+│   │   └── Student3.ipynb
 │   │
-│   ├── Descriptive Analysis Notebook.ipyb
+│   ├── Descriptive Analysis Notebook.ipynb
 │   │
 │   └── Output/
 │       └── Blank.txt
@@ -45,6 +45,7 @@ DS4021 Final Project/
 ├── Credit Risk Benchmark Dataset.csv
 ├── README.md
 └── Split_OG_Dataset.py
+```
 
 
 **Section 3: Group Member Responsibilities.**
@@ -53,7 +54,7 @@ Include a table listing each group member and their assigned modeling task. Each
 
 | Group Member | Individual Modeling Task | Individual Notebook |
 |---|---|---|
-| Natalie Schweickert | A penalized (Ridge, Lasso or ElasticNet) linear model (Linear Regression or Logistic Regression, as appropriate) AND a Support Vector Machine. | Student1.ipynb |
-| Kaitlin Luu | TWO ensemble methods: one Bagging-type model (e.g., Random Forest) AND one Boosting-type model (e.g., Gradient Boosting). | Student2.ipynb |
-| James Torgerson | ONE neural network implemented and trained in PyTorch | Student3.ipynb |
+| Natalie Schweickert | A penalized linear model (Ridge, Lasso, or ElasticNet) AND a Support Vector Machine (SVM) | Student1.ipynb |
+| Kaitlin Luu | Two ensemble methods: one Bagging-type model (e.g., Random Forest) AND one Boosting-type model (e.g., Gradient Boosting) | Student2.ipynb |
+| James Torgerson | One neural network implemented and trained in PyTorch | Student3.ipynb |
 
