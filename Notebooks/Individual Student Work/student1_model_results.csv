@@ -1,7 +1,0 @@
-Model,Evaluation,Accuracy,Precision,Recall,F1 Score,ROC-AUC,PR-AUC
-Baseline Logistic Regression,5-fold CV (training data),0.712,0.7584,0.6264,0.6853,0.7841,0.8016
-Penalized Logistic Regression,5-fold CV (training data),0.7138,0.7631,0.6242,0.6859,0.7851,0.8024
-Kernel SVM,5-fold CV (training data),0.7456,0.834,0.6135,0.7069,0.8228,0.8348
-Baseline Logistic Regression,Holdout (20% of training.csv),0.7226,0.7685,0.6375,0.6969,0.7949,0.8117
-Penalized Logistic Regression,Holdout (20% of training.csv),0.7245,0.7734,0.6353,0.6976,0.7948,0.8116
-Kernel SVM,Holdout (20% of training.csv),0.7447,0.8318,0.6136,0.7062,0.8317,0.8393
