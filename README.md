@@ -32,12 +32,13 @@ DS4021 Final Project/
 │
 ├── Notebooks/
 │   ├── Individual Student Work/
-│   │   ├── Final Reporting-Set Evaluation Notebook.ipynb
 │   │   ├── Student1.ipynb
 │   │   ├── Student2.ipynb
 │   │   └── Student3.ipynb
 │   │
 │   ├── Descriptive Analysis Notebook.ipynb
+│   │
+│   ├── Final Reporting-Set Evaluation Notebook.ipynb
 │   │
 │   └── Output/
 │       └── Blank.txt
