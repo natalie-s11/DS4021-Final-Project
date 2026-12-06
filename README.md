@@ -44,10 +44,11 @@ DS4021 Final Project/
 │   │
 │   └── Output/
 │       └── Blank.txt
+│
 ├── Credit Risk Benchmark Dataset.csv
-├── final_report.pdf
 ├── README.md
-└── Split_OG_Dataset.py
+├── Split_OG_Dataset.py
+└── final_report.pdf
 ```
 
 
