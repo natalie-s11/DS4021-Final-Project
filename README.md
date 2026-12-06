@@ -4,6 +4,8 @@ Machine Learning II Final Project
 Group 4 
 Group Members: Kaitlin Luu, Natalie Schweickert, James Torgerson
 
+**Overview:** In this project, we predict whether a borrower will experience serious delinquency within two years (`dlq_2yrs`) from credit-related features. Each group member tuned different models with 5-fold stratified cross-validation (ROC-AUC). The best model overall (Gradient Boosting) was refit on the full training set and evaluated once on a held-out reporting set. Our results are summarized in `final_report.pdf`.
+
 ## Explain Contents of the Repo
 
 **Section 1: Software and platform.**
