@@ -8,8 +8,7 @@ Group Members: Kaitlin Luu, Natalie Schweickert, James Torgerson
 
 ## Explain Contents of the Repo
 
-**Section 1: Software and platform.**
-List the Python version, Jupyter notebooks, packages (pandas, numpy, scikit-learn, matplotlib, seaborn, PyTorch), and operating system.
+### Section 1: Software and platform
 
 - python 3.14.3
 - Jupyter Notebooks: Executed in Visual Studio Code using the Jupyter extension
@@ -22,11 +21,10 @@ List the Python version, Jupyter notebooks, packages (pandas, numpy, scikit-lear
 - operating system: Linux and Windows
 
 
-**Section 2: A map of your documentation.**
-Provide a folder tree listing the files stored in each folder or subfolder.
+### Section 2: A map of your documentation
 
 ```text
-DS4021 Final Project/
+DS4021-Final-Project/
 │
 ├── Data/
 │   ├── reporting.csv
@@ -40,21 +38,22 @@ DS4021 Final Project/
 │   │
 │   ├── Descriptive Analysis Notebook.ipynb
 │   │
-│   ├── Final Reporting-Set Evaluation Notebook.ipynb
-│   │
-│   └── Output/
-│       └── Blank.txt
+│   └── Final Reporting-Set Evaluation Notebook.ipynb
+│
+├── Output/
+│   └── Blank.txt
 │
 ├── Credit Risk Benchmark Dataset.csv
+│
 ├── README.md
+│
 ├── Split_OG_Dataset.py
+│
 └── final_report.pdf
 ```
 
 
-**Section 3: Group Member Responsibilities.**
-Include a table listing each group member and their assigned modeling task. Each group member must be assigned a different modeling task, following the instructions specified in the Individual Component rubric for groups of two or three students. The assignments listed here MUST match the individual notebooks submitted to Canvas.
-
+### Section 3: Group Member Responsibilities
 
 | Group Member | Individual Modeling Task | Individual Notebook |
 |---|---|---|
