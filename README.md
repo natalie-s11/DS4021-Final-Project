@@ -17,7 +17,7 @@ List the Python version, Jupyter notebooks, packages (pandas, numpy, scikit-lear
 - matplotlib 3.11.2
 - seaborn 0.13.2
 - torch 2.14.0
-- operating system: Linux
+- operating system: Linux and Windows
 
 
 **Section 2: A map of your documentation.**
